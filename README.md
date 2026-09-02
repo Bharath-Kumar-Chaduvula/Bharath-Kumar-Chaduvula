@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  🌐 <a href="https://bharath-kumar-chaduvula.github.io">Portfolio</a> •
   📄 <a href="https://bharath-kumar-chaduvula.github.io/resume">Resume</a> •
   💼 <a href="https://www.linkedin.com/in/bharath-kumar-chaduvula-5245533b5">LinkedIn</a> •
   💻 <a href="https://github.com/Bharath-Kumar-Chaduvula">GitHub</a>
