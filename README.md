@@ -80,9 +80,7 @@ React.js • Node.js • REST APIs • Responsive Design • Modern Web Developm
 
 ## 🏅 Achievements
 
-* 🌟 Secured **99.17% in Class X SSC** (595/600) — scored **100/100 in Telugu and Mathematics**
-* 🌟 Secured **92.6% in Class XII Intermediate (MPC)** — A Grade, Board of Intermediate Education, A.P.
-* 📚 Maintaining **CGPA of 8.30** in B.Tech CSE at ICFAI University
+
 
 ---
 
